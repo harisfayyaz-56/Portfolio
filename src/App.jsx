@@ -67,7 +67,7 @@ export default function App() {
               <a href="#work" className="btn btn-primary">
                 View Projects
               </a>
-              <a href="/Haris-Fayyaz-CV.pdf" target="_blank" rel="noreferrer" className="btn btn-ghost">
+              <a href="/Haris%20Fayyaz%20CV.pdf" target="_blank" rel="noreferrer" className="btn btn-ghost">
                 Resume ↗
               </a>
               <a href={me.github} target="_blank" rel="noreferrer" className="btn btn-ghost">
